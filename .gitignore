@@ -1,0 +1,11 @@
+node_modules/
+target/
+*.jar
+*.log
+.DS_Store
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
